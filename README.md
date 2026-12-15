@@ -2,11 +2,11 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=205&color=0:0f172a,50:1d4ed8,100:6d28d9&text=H%C3%A0%20Th%C3%A0nh%20Long&fontColor=ffffff&fontSize=42&fontAlignY=36&desc=Unity%20/%20Game%20%C2%B7%20AI%20/%20ML%20%C2%B7%20Web%20/%20Frontend%20%C2%B7%20Building%20Real%20Systems&descAlignY=58&descSize=16&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=4F46E5&center=true&vCenter=true&repeat=true&width=680&lines=Hi%2C%20I%27m%20H%C3%A0%20Th%C3%A0nh%20Long;Unity%20%2F%20Game%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Web%20%2F%20Frontend;51%20Public%20%26%2045%20Private%20Projects;Open%20to%20Collaboration%20%26%20Interesting%20Problems)](https://github.com/HTL2910)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=4F46E5&center=true&vCenter=true&repeat=true&width=680&lines=Hi%2C%20I%27m%20H%C3%A0%20Th%C3%A0nh%20Long;Unity%20%2F%20Game%20%C2%B7%20AI%20%2F%20ML%20%C2%B7%20Web%20%2F%20Frontend;51%20Public%20%26%2047%20Private%20Projects;Open%20to%20Collaboration%20%26%20Interesting%20Problems)](https://github.com/HTL2910)
 
 <a href="https://htl2910.github.io/github-repos-dashboard/"><img alt="Interactive Dashboard" src="https://img.shields.io/badge/Interactive_Dashboard-2563EB?style=for-the-badge&logo=githubpages&logoColor=white"></a> <a href="https://htl2910.github.io/github-repos-dashboard/docs/ecosystem-map.html"><img alt="Ecosystem Map" src="https://img.shields.io/badge/Ecosystem_Map-Archify-0EA5E9?style=for-the-badge&logo=diagramsdotnet&logoColor=white"></a> <a href="https://hathanhlong2910.itch.io"><img alt="Itch.io" src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"></a> <img alt="Profile Views" src="https://komarev.com/ghpvc/?username=HTL2910&style=for-the-badge&color=6d28d9&label=VIEWS">
 
-<sub>📦 96 repos (51 public · 45 private) &nbsp;·&nbsp; 🕒 Synced 2026-12-14</sub>
+<sub>📦 98 repos (51 public · 47 private) &nbsp;·&nbsp; 🕒 Synced 2026-12-15</sub>
 
 </div>
 
@@ -27,7 +27,7 @@ Building software across **🎮 Unity / Game** (24), **🤖 AI / ML** (15), **�
 
 ```mermaid
 flowchart LR
-    DEV(["Hà Thành Long · 51 Public · 45 Private"])
+    DEV(["Hà Thành Long · 51 Public · 47 Private"])
     subgraph DOMAINS["Focus Domains"]
         D1["Unity / Game · 24"]
         D2["AI / ML · 15"]
@@ -85,7 +85,7 @@ flowchart LR
 
 <sub>👉 <a href="https://htl2910.github.io/github-repos-dashboard/">Explore all 51 public repos, charts &amp; interactive Knowledge Graph on the Web Dashboard</a></sub>
 
-### 🔒 Private Projects (45)
+### 🔒 Private Projects (47)
 
 | Repo | Purpose |
 |------|---------|
@@ -116,6 +116,8 @@ flowchart LR
 | **Misumi_data_Tool** | tool |
 | **mobile-remote** | Same-Gmail Mobile-to-Mobile Remote Control & Secure File Transfer (Android Kotlin + Express/WS + WebRTC + Web PWA) |
 | **muse-6-bxv-address-autofill** | MuseAssistantTeam #6: bxv-address-autofill — Package TypeScript decideAddress cho opilot-pm (BXV Smart Call) |
+| **muse-8-bai-toan-doanh-nghiep-hien-tai-trong-tho** | MuseAssistantTeam · #8: Bài toán doanh nghiệp hiện tại trong thời đại AI phát triển (2026)AI không còn là xu hướng tương lai – nó đang trở thành nền tảng cốt lõi của mọi ngành nghề. Đến năm 2026, adop |
+| **muse-9-lean-ai-ops-platform** | MuseAssistantTeam · #9: lean-ai-ops-platform — Bản thiết kế kiến trúc & prototype Lean AI Ops Platform cho doanh nghiệp 50 nhân sự |
 | **MUSE-TOOL-VIDEO** | Independent Windows tool for Muse account management and image/video automation |
 | **MuseAssistantTeam** | Công ty AI nhiều tài khoản Muse: chia việc theo sơ đồ công ty, hỏi đáp, duyệt bài, CEO báo cáo |
 | **my-gift** | unity |
@@ -138,12 +140,12 @@ flowchart LR
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/stats-dark.svg?v=202612141344"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/stats-light.svg?v=202612141344"><img alt="GitHub Stats" src="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/stats-light.svg?v=202612141344" height="175"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/langs-dark.svg?v=202612141344"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/langs-light.svg?v=202612141344"><img alt="Top Languages" src="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/langs-light.svg?v=202612141344" height="175"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/stats-dark.svg?v=202612151011"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/stats-light.svg?v=202612151011"><img alt="GitHub Stats" src="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/stats-light.svg?v=202612151011" height="175"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/langs-dark.svg?v=202612151011"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/langs-light.svg?v=202612151011"><img alt="Top Languages" src="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/langs-light.svg?v=202612151011" height="175"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/milestones-dark.svg?v=202612141344"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/milestones-light.svg?v=202612141344"><img alt="GitHub Trophies" src="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/milestones-light.svg?v=202612141344"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/milestones-dark.svg?v=202612151011"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/milestones-light.svg?v=202612151011"><img alt="GitHub Trophies" src="https://raw.githubusercontent.com/HTL2910/github-repos-dashboard/main/docs/cards/milestones-light.svg?v=202612151011"></picture>
 </p>
 
 ### 🐍 Contribution Activity
